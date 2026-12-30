@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 156" role="img" aria-labelledby="title">
+  <title id="title">Forman Muslim College University · 1926</title>
+  <defs>
+    <g id="spray" fill="#e8bd68" stroke="#72491c" stroke-width=".8">
+      <path d="M43 119Q13 99 9 49Q10 91 47 115Z"/>
+      <path d="M14 63Q6 45 14 33Q21 44 14 63Z"/>
+      <path d="M17 78Q3 74 3 59Q15 65 17 78ZM24 94Q8 91 5 77Q17 80 24 94ZM35 108Q16 107 11 94Q26 95 35 108Z"/>
+    </g>
+    <path id="star" d="m0-7 2 4 5 1-4 4 1 5-4-3-4 3 1-5-4-4 5-1Z"/>
+  </defs>
+  <use href="#spray"/><use href="#spray" transform="translate(146) scale(-1 1)"/>
+  <path fill="#073d35" stroke="#f3c976" stroke-width="4" d="M73 13Q97 25 126 22V69Q124 111 73 137Q22 111 20 69V22Q49 25 73 13Z"/>
+  <path fill="none" stroke="#f8dc9d" stroke-width="1.7" d="M73 19Q96 30 120 28V68Q118 106 73 130Q28 106 26 68V28Q50 30 73 19Z"/>
+  <path fill="#842939" stroke="#f1c576" stroke-width="2" d="M52 24 73 14 94 24V94H52Z"/>
+  <g fill="#f9d88c">
+    <use href="#star" x="39" y="49"/><use href="#star" x="107" y="49"/>
+    <path d="M73 0 77 9 73 13 69 9Z"/>
+    <path d="M57 35 73 11 89 35Z" stroke="#64252e" stroke-width="1.4"/>
+    <path d="M55 36H91V40H55ZM59 42H87V83H59ZM55 61H91V65H55Z"/>
+    <path fill="#692333" d="M63 82V72L66 68 69 72V82ZM77 82V72L80 68 83 72V82Z"/>
+    <circle fill="#fff9e8" stroke="#073d35" stroke-width="2.5" cx="73" cy="51" r="8.5"/>
+    <path d="M73 45V51L78 53" fill="none" stroke="#073d35" stroke-width="2.6"/>
+  </g>
+  <path fill="#f6c975" stroke="#073d35" stroke-width="3" d="M31 75Q54 68 73 81Q92 68 115 75V101Q92 97 73 110Q54 97 31 101Z"/>
+  <path fill="#fff8e3" stroke="#073d35" stroke-width="3" d="M36 70Q56 66 73 79Q90 66 110 70V95Q90 93 73 104Q56 93 36 95ZM73 79V104"/>
+  <path fill="none" stroke="#b28138" stroke-width="2.5" d="M43 78Q55 77 67 84M43 85Q55 84 67 91M103 78Q91 77 79 84M103 85Q91 84 79 91"/>
+  <g stroke="#f6ce7b" stroke-width="2.5" fill="#842939" stroke-linejoin="round">
+    <path d="M27 115 3 111 12 127 4 136 27 141ZM119 115 143 111 134 127 142 136 119 141Z"/>
+    <path d="M21 109Q73 126 125 109V133Q73 150 21 133Z"/>
+  </g>
+  <g fill="none" stroke="#fff2cf" stroke-width="3.2" stroke-linejoin="round">
+    <path d="m50 124 4-2v13m-4 0h8M67 130h-4q-3 0-3-3.5t3-3.5h2q3 0 3 4v5q0 5-7 4M74 126q1-3 4-3 6 0 3 5l-7 8h9M95 122q-7-1-7 7v3q0 4 4 3 4 0 4-4t-8-2"/>
+    <path d="M30 121l10 2M106 123l10-2"/>
+  </g>
+</svg>

@@ -1,0 +1,394 @@
+@media (prefers-reduced-motion: no-preference) {
+  .u-drop,
+  .unav dialog[open],
+  .u-title,
+  .u-article,
+  .u-report {
+    animation: lead 0.4s var(--ease) both;
+  }
+}
+@keyframes through {
+  from {
+    transform: scale(1.13) translateY(-5%);
+  }
+  to {
+    transform: scale(1.13) translateY(5%);
+  }
+}
+@keyframes take-in {
+  from {
+    transform: scale(1.042);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes lead {
+  from {
+    opacity: 0.25;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 1190px) {
+  .u-links {
+    gap: 13px;
+  }
+  .u-links button {
+    gap: 1px;
+    font-size: 13px;
+  }
+  .u-wrap {
+    width: 93%;
+  }
+  .u-actions {
+    gap: 12px;
+  }
+  .unav .u-btn.pine {
+    font-size: 14px;
+    padding: 13px 14px;
+    gap: 10px;
+  }
+  .u-quick a {
+    padding-inline: 15px;
+    gap: 10px;
+  }
+}
+@media (max-width: 1050px) {
+  .u-actions .u-hamb {
+    display: flex;
+  }
+  .u-actions {
+    gap: 20px;
+  }
+  .u-links {
+    display: none;
+  }
+  .u-links.expanded {
+    display: block;
+    position: absolute;
+    inset: 100% 0 auto;
+    height: auto;
+    max-height: calc(100svh - 124px);
+    overflow: auto;
+    background: var(--paper);
+    padding: 12px 5% 24px;
+    box-shadow: 0 24px 26px #02191335;
+  }
+  .u-links > div {
+    height: auto;
+  }
+  .u-links button {
+    font-size: 17px;
+    height: 49px;
+    width: 100%;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+  }
+  .u-drop {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    padding-block: 0;
+  }
+
+  .u-quick a {
+    flex-wrap: wrap;
+    font-size: 15px;
+  }
+  .u-quick a svg:last-child {
+    display: none;
+  }
+
+  .u-focus > div {
+    padding: 5vw;
+  }
+  .u-bulletin {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .u-foot > .u-wrap:first-child {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .u-foot > .u-wrap:first-child > div {
+    grid-column: 1/-1;
+  }
+  .u-find,
+  .u-article {
+    gap: 5vw;
+  }
+  .u-title h1 {
+    font-size: clamp(40px, 5.9vw, 64px);
+  }
+}
+@media (max-width: 760px) {
+  .u-wrap {
+    width: 90%;
+  }
+  .u-mast {
+    height: 76px;
+  }
+  .u-actions {
+    gap: 13px;
+  }
+  .identity {
+    font-size: 19px;
+    gap: 7px;
+  }
+  .identity img {
+    width: 38px;
+  }
+  .u-switches {
+    gap: 12px;
+  }
+  .u-bar nav {
+    gap: 14px;
+  }
+  .u-bar nav a:nth-child(2),
+  .u-bar nav a:nth-child(3) {
+    display: none;
+  }
+  .u-compare a {
+    padding-inline: 8px;
+  }
+  .u-history:after {
+    background: linear-gradient(0deg, #011b16f7, #051e159c 43%, #02231717 83%);
+  }
+
+  .u-stage {
+    min-height: clamp(475px, 68svh, 610px);
+    padding-block: 145px 98px;
+    justify-content: flex-end;
+  }
+
+  #campus-main .u-mark {
+    font-size: 11px;
+    margin-bottom: 16px;
+    letter-spacing: 0.1em;
+    gap: 10px;
+  }
+  #campus-main .u-btn {
+    font-size: 15px;
+    padding: 14px 17px;
+    gap: 18px;
+  }
+  .u-controls {
+    gap: 8px;
+    bottom: 24px;
+    font-size: 12px;
+  }
+  .u-controls > button {
+    height: 40px;
+    width: 40px;
+  }
+  .u-notices .u-wrap {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 2px 7px;
+    min-height: 104px;
+    padding-block: 10px 17px;
+  }
+  .u-notices strong {
+    border: none;
+    font-size: 11px;
+    gap: 8px;
+  }
+  .u-notices a:first-of-type {
+    grid-column: 1/-1;
+    grid-row: 2;
+    justify-content: space-between;
+    line-height: 1.3;
+  }
+  .u-notices .u-all {
+    display: none;
+  }
+  .u-quick {
+    grid-template-columns: 1fr 1fr;
+    padding: 22px 0;
+    gap: 18px 8px;
+  }
+  .u-quick a,
+  .u-quick a + a {
+    font-size: 14px;
+    flex-wrap: nowrap;
+    border: 0;
+    gap: 8px;
+    padding-inline: 0;
+    line-height: 1.3;
+  }
+  .u-quick a svg:first-child {
+    width: 22px;
+    height: 22px;
+  }
+  .u-find,
+  .u-article,
+  .u-title,
+  .u-focus,
+  .u-bulletin {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .u-faculties {
+    display: flex;
+    overflow-x: auto;
+    gap: 18px;
+    scrollbar-width: thin;
+  }
+  #campus-main .u-faculties button {
+    font-size: 14px;
+    white-space: nowrap;
+    width: auto;
+  }
+  .u-faculties svg {
+    display: none;
+  }
+  .u-results a {
+    font-size: 22px;
+  }
+  .u-focus {
+    gap: 0;
+  }
+  .u-focus img {
+    min-height: 0;
+    aspect-ratio: 1.4;
+  }
+  .u-focus > div {
+    padding: 42px 5%;
+  }
+  .u-events {
+    border: 0;
+    padding: 18px 0 0;
+  }
+  .u-news {
+    gap: 15px;
+  }
+  .u-news img {
+    aspect-ratio: 1;
+  }
+  #campus-main .u-news h3 {
+    font-size: 21px;
+  }
+  .u-history .u-wrap {
+    padding-block: 170px 35px;
+  }
+  .u-era {
+    min-height: 290px;
+  }
+  .u-years {
+    margin-top: 20px;
+  }
+  .u-foot > .u-wrap:first-child {
+    grid-template-columns: 1fr 1fr;
+    padding-block: 40px;
+  }
+  .u-foot section {
+    font-size: 14px;
+  }
+  .u-title img {
+    height: auto;
+    aspect-ratio: 1.7;
+  }
+  .u-title {
+    padding-bottom: 26px;
+  }
+  .u-article {
+    margin-block: 32px 60px;
+  }
+  .u-storylink {
+    font-size: 15px;
+    gap: 4px;
+  }
+  .u-storylink small {
+    min-width: 76px;
+  }
+  .u-article aside {
+    margin-top: 14px;
+  }
+  .u-counts {
+    font-size: 13px;
+  }
+  .u-types {
+    margin-bottom: 42px;
+  }
+}
+@media (max-width: 495px) {
+  .unav .u-actions .u-btn.pine {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+  .u-actions .u-btn svg {
+    display: none;
+  }
+  .u-mast {
+    width: 94%;
+  }
+  .identity {
+    font-size: clamp(15px, 4.3vw, 19px);
+  }
+  .identity img {
+    width: clamp(32px, 8vw, 38px);
+  }
+  .u-actions {
+    gap: 10px;
+  }
+  .u-bar .u-wrap {
+    width: 94%;
+  }
+  .u-bar nav {
+    gap: 9px;
+    font-size: 12px;
+  }
+  .u-switches button svg {
+    display: none;
+  }
+}
+@media (max-width: 355px) {
+  .unav .u-actions .u-btn.pine {
+    padding: 10px 7px;
+    font-size: 12px;
+  }
+  .u-actions {
+    gap: 8px;
+  }
+  .u-compare a {
+    padding-inline: 6px;
+  }
+}
+html[lang="ur"] :is(.unav, #campus-main, .u-foot) {
+  font-family: "Noto Naskh Arabic Variable", "DM Sans Variable", sans-serif;
+  --serif: "Noto Naskh Arabic Variable", serif;
+}
+html[lang="ur"] #campus-main :is(h1, h2, h3, .u-mark),
+html[lang="ur"] .identity {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+html[lang="ur"] .u-history:after {
+  background:
+    linear-gradient(270deg, #051f1be0, transparent 90%),
+    linear-gradient(0deg, #051f1baa, transparent);
+}
+html[lang="ur"] .u-controls > button,
+html[lang="ur"] .u-inline svg,
+html[lang="ur"] .u-btn svg,
+html[lang="ur"] .u-notices button {
+  transform: scaleX(-1);
+}
+html[lang="ur"] .u-compare {
+  font-family: "DM Sans Variable", sans-serif;
+}
+html[lang="ur"] .u-bar nav {
+  font-size: 15px;
+}
+html[lang="ur"] .u-links button {
+  font-size: 17px;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

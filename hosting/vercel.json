@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "regions": ["fra1"],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "same-origin" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/", "destination": "/api/campus?path=home" },
+    { "source": "/:path*", "destination": "/api/campus?path=:path*" }
+  ]
+}

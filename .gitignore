@@ -1,0 +1,10 @@
+node_modules/
+.review/
+*.log
+**/.env
+**/.env.local
+**/.runtime/
+modern/public/media/
+test-results/
+playwright-report/
+

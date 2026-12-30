@@ -1,0 +1,320 @@
+/* The skyline and type settle separately. The masthead stays usable throughout. */
+.u-lead h1 span {
+  display: block;
+}
+@view-transition {
+  navigation: auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .u-section.in-view > * {
+    animation: arrive 0.78s var(--ease) backwards;
+  }
+  .u-section.in-view > :nth-child(2) {
+    animation-delay: 0.095s;
+  }
+  ::view-transition-old(root) {
+    animation: leave-page 420ms ease-in both;
+  }
+  ::view-transition-new(root) {
+    animation: turn-page 540ms cubic-bezier(0.55, 0, 0.16, 1) both;
+  }
+  ::view-transition-image-pair(root) {
+    isolation: isolate;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    mix-blend-mode: normal;
+  }
+  body:has(#campus-opening.open) .u-hero {
+    --start: 0.21s;
+  }
+  .u-scene:not(.active) {
+    transition: opacity 0.7s ease-in-out;
+  }
+  .u-scene.active {
+    animation: take-in 5s var(--ease) both;
+  }
+  .u-lead .u-mark,
+  .day-caption,
+  .u-paths,
+  .u-controls {
+    animation: settle 0.7s var(--ease) backwards;
+    animation-delay: var(--start, 0s);
+  }
+  .u-lead .u-mark span {
+    animation: extend 0.65s var(--start, 0s) var(--ease) backwards;
+  }
+  .u-lead h1 span {
+    animation: reveal-type 0.85s var(--ease) backwards;
+    animation-delay: calc(var(--start, 0s) + 0.04s);
+  }
+  .u-lead h1 span + span {
+    animation-delay: calc(var(--start, 0s) + 0.14s);
+  }
+  .day-caption {
+    animation-delay: calc(var(--start, 0s) + 0.2s);
+  }
+  .u-paths {
+    animation-delay: calc(var(--start, 0s) + 0.29s);
+  }
+  .u-controls {
+    animation-delay: calc(var(--start, 0s) + 0.36s);
+  }
+  .u-title h1,
+  .u-report h1 {
+    animation: reveal-type 0.78s 0.06s var(--ease) backwards;
+  }
+  .u-title p:not(.u-mark),
+  .u-title .u-btn,
+  #app-root {
+    animation: settle 0.66s 0.18s var(--ease) backwards;
+  }
+  .u-article-photo {
+    animation: unmask 0.85s var(--ease) backwards;
+  }
+  .u-article > *,
+  .u-notices a[aria-live] {
+    animation: settle 0.5s 0.12s var(--ease) backwards;
+  }
+  .u-article aside {
+    animation-delay: 0.22s;
+  }
+  .u-hero .u-btn svg,
+  .u-inline svg,
+  .u-results svg {
+    transition: translate 0.28s var(--ease);
+  }
+  :is(.u-hero .u-btn, .u-inline, .u-results a):hover svg {
+    translate: 3px 0;
+  }
+  [dir="rtl"] :is(.u-hero .u-btn, .u-inline, .u-results a):hover svg {
+    translate: -3px 0;
+  }
+  @supports (animation-timeline: view()) {
+    .u-hero {
+      view-timeline: --campus block;
+    }
+    .u-hero .u-scene.active {
+      animation:
+        take-in 5s var(--ease) both,
+        walk-in linear both;
+      animation-timeline: auto, --campus;
+      animation-range:
+        normal,
+        exit 0% exit 95%;
+    }
+    .u-quick a,
+    .u-article > article > section,
+    .u-storylink {
+      animation: settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 95%;
+    }
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0.5;
+    transform: translateY(26px);
+  }
+}
+@keyframes leave-page {
+  to {
+    opacity: 0.7;
+    transform: scale(0.985);
+  }
+}
+@keyframes turn-page {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+@keyframes extend {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes walk-in {
+  to {
+    scale: 1.08;
+    translate: 0 6%;
+  }
+}
+@keyframes unmask {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+/* A real scroll track with buttons as a parallel way to read the history. */
+.history-track {
+  position: relative;
+  background: var(--forest);
+  color: white;
+}
+.history-track[data-scroll] .u-history {
+  position: sticky;
+  top: 0;
+}
+/* Put the extra length into content so sticky can travel inside its parent. */
+.history-track[data-scroll]::after {
+  content: "";
+  display: block;
+  height: 125svh;
+}
+.history-track .u-history {
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+}
+.history-track .u-history .u-wrap {
+  padding-block: clamp(36px, 7svh, 110px);
+}
+.u-history img {
+  object-position: 70% center;
+  transition: opacity 0.75s ease;
+}
+.u-history:after {
+  background:
+    linear-gradient(90deg, #031b16f5, #042018aa 42%, #00160908 82%),
+    linear-gradient(0deg, #001b13a8, transparent 44%);
+}
+[dir="rtl"] .u-history img {
+  object-position: 38% center;
+}
+.u-era > div {
+  grid-area: 1/1;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.2s,
+    visibility 0.2s;
+}
+.u-era > div[data-current="true"] {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.51s 0.18s,
+    transform 0.68s 0.15s var(--ease);
+}
+.u-era strong {
+  display: block;
+  font:
+    390 clamp(72px, min(11vw, 17svh), 182px)/0.93 "Newsreader Variable",
+    Georgia,
+    serif;
+  letter-spacing: -0.065em;
+  color: var(--gold);
+  font-variant-numeric: lining-nums;
+  text-align: left;
+}
+[dir="rtl"] .u-era strong {
+  text-align: right;
+}
+#campus-main .u-era h2 {
+  max-width: 21ch;
+  font-size: clamp(32px, 3.6vw, 66px);
+}
+.u-years {
+  position: relative;
+  max-width: min(630px, 80%);
+}
+.u-years:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  height: 2px;
+  width: 100%;
+  background: var(--gold);
+  transform: scaleX(var(--read, 0));
+  transform-origin: left;
+  pointer-events: none;
+}
+.history-track:not([data-scroll]) .u-years:after {
+  display: none;
+}
+[dir="rtl"] .u-years:after {
+  transform-origin: right;
+}
+#campus-main .u-years button {
+  flex: 1 1 0;
+  border-color: #fff7;
+}
+#campus-main .u-years button:last-child {
+  flex: none;
+  width: 55px;
+  margin-inline-end: -55px;
+  white-space: nowrap;
+}
+.u-years button:last-child:before {
+  margin-inline-start: -4px;
+}
+.u-years button:before {
+  transition:
+    box-shadow 0.35s,
+    background 0.35s;
+}
+@media (max-width: 760px) {
+  .history-track .u-history {
+    align-items: end;
+  }
+  .history-track .u-history .u-wrap {
+    padding-block: 27svh 36px;
+  }
+  .history-track #history:after {
+    background: linear-gradient(
+      0deg,
+      #031f19 3%,
+      #031f19e8 43%,
+      #031f19b3 63%,
+      transparent 95%
+    );
+  }
+  .history-track #history img {
+    height: 64%;
+    mask-image: linear-gradient(black 68%, transparent);
+    object-position: 70% 30%;
+  }
+  #campus-main .u-history .u-mark {
+    margin-bottom: 14px;
+  }
+  #campus-main .u-history .u-era p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+  #campus-main .u-history .u-inline {
+    margin-top: 20px;
+  }
+  .u-years {
+    max-width: calc(100% - 54px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .history-track .u-history {
+    min-height: 0;
+  }
+}

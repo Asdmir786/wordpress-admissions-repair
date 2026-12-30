@@ -1,0 +1,256 @@
+/* The campus masthead sits on the photograph only at the home route. */
+.unav[data-page="home"] {
+  position: absolute;
+  inset: 0 0 auto;
+  color: #fff;
+  background: none;
+  border: 0;
+}
+.unav[data-page="home"] .u-mast {
+  border-bottom: 1px solid #ffffff4a;
+}
+.unav[data-page="home"] :is(.u-drop, .u-links.expanded) {
+  color: var(--forest);
+}
+.unav[data-page="home"]
+  .u-links:not(.expanded)
+  button:is(:hover, [aria-expanded="true"]) {
+  color: var(--gold);
+}
+.unav[data-page="home"] .u-actions .u-btn {
+  color: var(--forest);
+  background: var(--paper);
+}
+.unav[data-page="home"] .u-actions .u-btn:hover {
+  background: var(--gold);
+}
+.u-bar .u-wrap {
+  height: 38px;
+}
+.u-bar nav {
+  font-weight: 500;
+}
+.unav .u-compare {
+  border-radius: 30px;
+  border-color: #fff5;
+  padding: 2px;
+}
+.unav .u-compare a {
+  border-radius: 30px;
+}
+.unav .u-compare a[aria-current] {
+  background: var(--paper);
+}
+.unav :is(.u-btn, .u-btn.pine),
+#campus-main .u-btn {
+  border-radius: 40px;
+}
+.unav .identity {
+  font-weight: 530;
+  letter-spacing: -0.025em;
+}
+.u-links button {
+  font-weight: 580;
+}
+.u-links button svg {
+  transition: transform 0.32s var(--ease);
+}
+.u-home .u-quick a {
+  transition: color 0.3s;
+}
+.u-home .u-quick a:hover {
+  color: #89622f;
+}
+#campus-main .u-find h2 {
+  font-size: clamp(38px, 4.5vw, 84px);
+  letter-spacing: -0.045em;
+}
+.u-find label {
+  border-radius: 8px;
+}
+#campus-main .u-faculties button {
+  padding-inline: 14px;
+  transition: background 0.25s;
+}
+#campus-main .u-faculties button:hover {
+  background: #edece3;
+}
+#campus-main .u-faculties button[aria-pressed="true"] {
+  background: #e3ece5;
+}
+.u-results a {
+  transition:
+    padding 0.25s var(--ease),
+    color 0.25s;
+}
+.u-results a:hover {
+  padding-inline-start: 14px;
+}
+.u-results > p span {
+  padding: 2px 10px;
+  background: #e3ece5;
+  border-radius: 24px;
+}
+.u-news a img {
+  border-radius: 5px;
+  transition: border-radius 0.6s var(--ease);
+}
+.u-news a:hover img {
+  border-end-end-radius: 64px;
+}
+.u-article-photo img[src$="students.webp"],
+.u-news img[src$="students.webp"] {
+  object-position: 78% center;
+}
+.u-home .u-focus {
+  background: var(--forest);
+}
+.u-focus figure {
+  border-start-end-radius: clamp(65px, 10vw, 190px);
+}
+.u-focus img {
+  object-position: 51% 40%;
+}
+.u-article aside {
+  border-top: 3px solid var(--pine);
+  padding-top: 22px;
+}
+.u-article aside a {
+  gap: 14px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .u-article-photo img {
+    animation: take-in 4s var(--ease);
+  }
+  @supports (animation-timeline: view()) {
+    .u-focus img {
+      animation: through linear both;
+      animation-timeline: view();
+    }
+  }
+}
+@keyframes reveal-type {
+  from {
+    clip-path: inset(-12% 0 105%);
+    transform: translateY(12%);
+  }
+  to {
+    clip-path: inset(-12% 0 -15%);
+    transform: none;
+  }
+}
+@media (max-width: 760px) {
+  .u-notices .u-wrap {
+    min-height: 92px;
+  }
+  .u-notices strong {
+    font-size: 11px;
+  }
+  .u-focus figure {
+    border-radius: 0 0 0 55px;
+  }
+  .u-article-photo {
+    border-radius: 0 0 0 44px;
+  }
+}
+.u-intake {
+  background: #e6eee8;
+  color: var(--forest);
+  padding-block: clamp(42px, 5.8vw, 104px);
+}
+.u-intake .u-wrap {
+  display: grid;
+  grid-template-columns: 0.85fr 1.3fr;
+  gap: 8vw;
+}
+#campus-main .u-intake h2 {
+  max-width: 11ch;
+}
+.u-dates {
+  --indent: clamp(82px, 8vw, 130px);
+  border-top: 1px solid #97afa3;
+}
+.u-dates > div {
+  border-bottom: 1px solid #97afa3;
+}
+#campus-main .u-dates button {
+  display: grid;
+  align-items: center;
+  grid-template-columns: var(--indent) 1fr 22px;
+  width: 100%;
+  text-align: start;
+  padding: 23px 0;
+  font: 500 clamp(22px, 1.85vw, 34px)/1.15 var(--serif);
+}
+.u-dates span {
+  font:
+    600 15px/1.2 "DM Sans Variable",
+    sans-serif;
+  letter-spacing: -0.01em;
+}
+.u-dates button svg {
+  transition: transform 0.35s var(--ease);
+}
+.u-dates button[aria-expanded="true"] svg {
+  transform: rotate(45deg);
+}
+.u-step {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition:
+    grid-template-rows 0.4s var(--ease),
+    visibility 0.4s;
+  visibility: hidden;
+}
+.u-step[aria-hidden="false"] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+.u-step > div {
+  overflow: hidden;
+  padding-inline: var(--indent) 18px;
+}
+.u-step p {
+  line-height: 1.6;
+  max-width: 52ch;
+}
+.u-step a.u-inline {
+  margin: 18px 0 26px;
+  font-size: 15px;
+}
+.u-intake + .u-focus {
+  margin-top: 0;
+}
+.u-home .u-intake,
+#campus-main > .u-intake:last-child {
+  margin-bottom: 0;
+}
+#campus-main .u-degree h2 {
+  font-size: clamp(30px, 2.6vw, 50px);
+  margin-bottom: 16px;
+}
+.u-degree + .u-degree {
+  margin-top: 35px;
+}
+@media (max-width: 760px) {
+  .u-intake .u-wrap {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .u-intake .u-inline {
+    margin-top: 18px;
+  }
+  .u-dates {
+    --indent: 68px;
+  }
+  .u-dates span {
+    font-size: 13px;
+  }
+  #campus-main .u-dates button {
+    font-size: 20px;
+    padding-block: 20px;
+  }
+  .u-step > div {
+    padding-inline: 0 10px;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "fmcu-university",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun tools/assets.ts && vite build",
+    "check": "tsc --noEmit",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@inertiajs/react": "^3.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "latest",
+    "gsap": "^3.15.0",
+    "@fontsource-variable/dm-sans": "latest",
+    "@fontsource-variable/newsreader": "latest",
+    "@fontsource-variable/noto-naskh-arabic": "latest"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/bun": "latest",
+    "typescript": "^7.1.2",
+    "@playwright/test": "latest",
+    "sharp": "latest",
+    "prettier": "latest"
+  }
+}

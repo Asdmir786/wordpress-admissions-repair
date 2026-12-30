@@ -1,0 +1,300 @@
+#campus-main .u-inline {
+  background: var(--pine);
+  color: white;
+  padding: 13px 20px;
+  border-radius: 32px;
+  border: 0;
+  font-weight: 570;
+  width: fit-content;
+  max-width: 100%;
+}
+#campus-main :is(.u-history, .u-focus) .u-inline {
+  background: var(--gold);
+  color: var(--forest);
+}
+#campus-main .u-inline:hover {
+  background: #195c4d;
+  color: white;
+}
+#campus-main .study-level {
+  display: inline-flex;
+  margin-top: 24px;
+  background: #e8ebe5;
+  border-radius: 40px;
+  padding: 4px;
+}
+#campus-main .study-level button {
+  padding: 10px 22px;
+  border-radius: 32px;
+  font-size: 15px;
+  font-weight: 600;
+}
+#campus-main :is(.study-level, .guide-stops) button[aria-pressed="true"] {
+  background: var(--pine);
+  color: white;
+}
+.college-advice p,
+.guide-info p {
+  font-size: 17px;
+  line-height: 1.62;
+}
+.life-heading,
+.life-arrows,
+.life-stories h3,
+.guide-stops,
+.guide-info strong,
+.u-catalogue :is(li, label, span, dl > div) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.life-heading,
+.life-stories h3,
+.u-catalogue :is(li, dl > div) {
+  justify-content: space-between;
+}
+.life-heading {
+  margin-bottom: 32px;
+  align-items: flex-end;
+}
+#campus-main .life-arrows button {
+  border-radius: 50%;
+  border: 1px solid #8da49c;
+  display: grid;
+  place-content: center;
+  width: 46px;
+  height: 46px;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+#campus-main .life-arrows button:hover {
+  background: var(--pine);
+  color: white;
+}
+[dir="rtl"] .life-arrows svg {
+  transform: scaleX(-1);
+}
+.life-stories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2vw;
+}
+.life-stories a {
+  display: block;
+  min-width: 0;
+  animation: guide-enter 0.5s ease both;
+}
+.life-stories figure {
+  position: relative;
+  aspect-ratio: 1.46;
+  margin: 0 0 20px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.life-stories img,
+.guide-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.72s var(--ease);
+}
+.life-stories a:hover img {
+  transform: scale(1.05);
+}
+.life-stories span,
+.u-catalogue small {
+  font-weight: 500;
+  color: #4d6659;
+  font-size: 14px;
+}
+#campus-main .life-stories h3 {
+  margin-top: 10px;
+  line-height: 1.13;
+  font-size: clamp(25px, 2.1vw, 42px);
+  align-items: flex-start;
+}
+.u-guide,
+.u-catalogue {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6vw;
+}
+.u-guide {
+  border-top: 1px solid var(--line);
+  padding-top: 6vw;
+}
+.guide-photo {
+  position: relative;
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 5px 92px 5px 5px;
+  background: #e5ebe3;
+}
+.guide-photo img {
+  position: absolute;
+  inset: 0;
+  animation: guide-enter 0.55s var(--ease) both;
+}
+.guide-stops {
+  margin: 24px 0;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#campus-main .guide-stops button {
+  border: 1px solid #9ab1a7;
+  border-radius: 24px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 560;
+  transition: background 0.25s;
+}
+#campus-main .guide-stops button:hover {
+  border-color: var(--forest);
+}
+.guide-info {
+  animation: guide-enter 0.42s var(--ease);
+}
+.guide-info strong {
+  font-weight: 620;
+}
+#campus-main .guide-info p {
+  margin: 12px 0 18px;
+  max-width: 52ch;
+}
+.u-catalogue {
+  align-items: start;
+  grid-template-columns: 0.8fr 1.2fr;
+  padding-block: 4vw;
+  border-bottom: 1px solid var(--line);
+}
+#campus-main .u-catalogue h2 {
+  font-size: clamp(35px, 3.4vw, 64px);
+}
+.u-catalogue dd {
+  margin: 0;
+  font-weight: 600;
+}
+.u-catalogue dl > div,
+.u-catalogue li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.u-catalogue label {
+  background: white;
+  border: 1px solid #839a90;
+  padding: 13px 16px;
+  border-radius: 7px;
+  margin: 18px 0;
+}
+.u-catalogue label:focus-within {
+  outline: 2px solid var(--pine);
+}
+.u-catalogue > div {
+  min-width: 0;
+}
+.u-catalogue input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  min-width: 0;
+  flex: 1;
+  color: inherit;
+}
+.u-catalogue ul {
+  list-style: none;
+  padding: 0;
+  padding-inline-end: 15px;
+  max-height: 338px;
+  overflow: auto;
+  scrollbar-color: #7a978c transparent;
+  scrollbar-width: thin;
+}
+.u-catalogue small {
+  display: block;
+  margin-top: 4px;
+}
+.u-catalogue li div:last-child {
+  white-space: nowrap;
+  text-align: end;
+  font-size: 14px;
+}
+.u-catalogue li b {
+  font-weight: 620;
+}
+.u-catalogue li span {
+  justify-content: end;
+  gap: 4px;
+}
+.u-catalogue li button {
+  font-weight: 600;
+}
+@keyframes guide-enter {
+  from {
+    opacity: 0.5;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 850px) {
+  .u-guide,
+  .u-catalogue {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 40px;
+  }
+  .guide-photo {
+    aspect-ratio: 1.65;
+    max-height: 390px;
+    width: 100%;
+  }
+  .life-stories {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .life-stories a:last-child {
+    display: none;
+  }
+  .u-catalogue li {
+    font-size: 15px;
+  }
+}
+@media (max-width: 580px) {
+  .life-stories {
+    grid-template-columns: 1fr;
+  }
+  .life-stories a:nth-child(2) {
+    display: none;
+  }
+  #campus-main .life-arrows button {
+    height: 39px;
+    width: 39px;
+  }
+  .life-arrows {
+    gap: 6px;
+  }
+  #campus-main .life-heading h2 {
+    font-size: clamp(29px, 7.6vw, 40px);
+  }
+  .life-heading {
+    margin-bottom: 21px;
+  }
+  .u-guide {
+    padding-bottom: 0;
+  }
+  #campus-main .guide-stops button {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  #campus-main .study-level button {
+    padding: 10px 18px;
+  }
+  .u-catalogue dl > div {
+    font-size: 14px;
+  }
+}

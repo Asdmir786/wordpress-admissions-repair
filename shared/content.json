@@ -1,0 +1,544 @@
+[
+  {
+    "slug": "home",
+    "title": "Forman Muslim College University",
+    "summary": "A university in Lahore where the classroom extends into the city.",
+    "body": "Find a programme, explore our campus or check the latest admissions dates.",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "admissions",
+    "title": "Undergraduate admissions",
+    "summary": "Applications for the autumn 2027 intake close on 30 June.",
+    "body": "Choose a programme and check the entry requirements. Keep your academic transcript at hand. You can apply while you wait for your final results.\n\nApplications open on 12 January. Shortlisted applicants receive an invitation to the July interviews through the applicant portal. Decisions appear there in August.",
+    "image": "students.webp",
+    "category": "Admissions",
+    "date": ""
+  },
+  {
+    "slug": "apply",
+    "title": "Apply for admission",
+    "summary": "Start or continue your undergraduate application.",
+    "body": "Choose your degree and follow the steps to submit your academic record.",
+    "image": "students.webp",
+    "category": "Admissions",
+    "date": ""
+  },
+  {
+    "slug": "staff",
+    "title": "Admissions office",
+    "summary": "Applications and review decisions.",
+    "body": "Select an application to view its documents and record a decision.",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "programmes",
+    "title": "Find a programme",
+    "summary": "Explore eight undergraduate degrees across four faculties.",
+    "body": "All programmes begin with a shared foundation in writing, quantitative reasoning and civic life. In the final year, students complete an independent research or design project.",
+    "image": "arcade.webp",
+    "category": "Academics",
+    "date": ""
+  },
+  {
+    "slug": "fees",
+    "title": "Tuition and fees",
+    "summary": "Plan for the first semester of your undergraduate degree.",
+    "body": "Humanities and social sciences cost Rs 128,000 per semester. Business and mathematics cost Rs 142,000. Computer science, environmental science and physics cost Rs 156,000, including access to teaching laboratories.\n\nThese figures cover a standard course load. Housing and transport are separate. Students with a financial aid application in progress may request an extension from the bursar.",
+    "image": "campus.webp",
+    "category": "Admissions",
+    "date": ""
+  },
+  {
+    "slug": "scholarships",
+    "title": "Scholarships and aid",
+    "summary": "Students can request financial support alongside their application.",
+    "body": "The FMCU Bursary covers part or all of tuition according to demonstrated need. Travel grants help students who commute from outside Lahore.\n\nSelect financial aid when speaking to the admissions office. The aid committee reviews only complete applications. The priority date is 15 June.",
+    "image": "courtyard.webp",
+    "category": "Admissions",
+    "date": ""
+  },
+  {
+    "slug": "faculties",
+    "title": "Faculties and departments",
+    "summary": "Explore our academic community.",
+    "body": "The Faculty of Science houses Physics and Environmental Science. Computing and Mathematics share the engineering workshop. The Faculty of Arts and Social Sciences brings English and Psychology together. Business and Economics share the enterprise studio.",
+    "image": "robotics.webp",
+    "category": "Academics",
+    "date": ""
+  },
+  {
+    "slug": "calendar",
+    "title": "Academic calendar",
+    "summary": "Key dates for current and incoming students.",
+    "body": "12 January · Applications open\n\n15 June · Financial aid priority date\n\n30 June · Undergraduate applications close\n\n23 August · Welcome week begins\n\n30 August · Autumn teaching begins\n\n13–22 December · End of semester examinations",
+    "image": "campus.webp",
+    "category": "Academics",
+    "date": ""
+  },
+  {
+    "slug": "about",
+    "title": "About FMCU",
+    "summary": "The story of a college built around a reading room.",
+    "body": "In 1926, Lahore teachers opened a reading room beside a walled garden. Students came in the evening to borrow books and debate the issues of the day.\n\nThe first lecture hall opened in 1938. Its brick arcade still connects the library with the main quadrangle. Today students use the garden for fieldwork, sketching and the annual book fair.\n\nFMCU now brings a two-year intermediate college and a four-year undergraduate university together on one campus. Students from both attend public lectures, play for their houses and share the reading room.",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "leadership",
+    "title": "University leadership",
+    "summary": "How decisions are made at Forman Muslim.",
+    "body": "The Academic Council oversees degree programmes and curriculum changes. Faculty boards bring proposals to the council each term, with student representatives attending open sessions.\n\nThe registrar keeps the minutes and coordinates queries about academic regulations.",
+    "image": "library.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "alumni",
+    "title": "Alumni",
+    "summary": "Stay connected with the people you studied with.",
+    "body": "The alumni reading circle meets on the first Saturday of the month at the library. Graduates also mentor final-year students in the spring studio.\n\nFor transcript requests, contact the registrar with your graduation year and student reference.",
+    "image": "arcade.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "contact",
+    "title": "Contact and directions",
+    "summary": "Visit the main campus in Lahore.",
+    "body": "Enter through the garden gate and follow the brick path to the clock tower. The admissions office is on the ground floor to the left of the arch.\n\nThe information desk is open Monday to Friday, 9 am to 4 pm. A step-free entrance faces the east lawn.",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "directory",
+    "title": "Campus directory",
+    "summary": "Where to find the right office.",
+    "body": "Admissions · Clock Tower, ground floor\n\nRegistrar · East Wing, room 14\n\nFinancial aid · Garden Court, room 3\n\nStudent affairs · Union Hall, first floor\n\nLibrary services · Reading Room, main desk",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "research",
+    "title": "Research",
+    "summary": "How Lahore’s streets shape the air we breathe.",
+    "body": "A citywide project brings engineering students, economists and field researchers together. Small sensors measure airborne particles on the walk to school and at busy junctions.\n\nStudents compare readings from shaded streets and exposed roads. At weekly workshops they check their measurements against a reference instrument before sharing the maps.",
+    "image": "cholistan.webp",
+    "category": "Research",
+    "date": ""
+  },
+  {
+    "slug": "library",
+    "title": "University library",
+    "summary": "Find a quiet seat, a rare book or a research partner.",
+    "body": "The main reading room opens from 8 am to 9 pm on weekdays and 10 am to 5 pm on Saturdays. The archive desk closes at 4 pm.\n\nBring your university card to borrow books. For access to manuscripts, visit the special collections team on the upper gallery.",
+    "image": "reading-room.webp",
+    "category": "Academics",
+    "date": "",
+    "shelves": [
+      [
+        "The Reluctant Fundamentalist",
+        "Mohsin Hamid",
+        "FIC HAM",
+        "East 2"
+      ],
+      [
+        "The Wandering Falcon",
+        "Jamil Ahmad",
+        "FIC AHM",
+        "East 2"
+      ],
+      [
+        "Aag Ka Darya",
+        "Qurratulain Hyder",
+        "URD HYD",
+        "East 4"
+      ],
+      [
+        "Kulliyat-e-Iqbal",
+        "Muhammad Iqbal",
+        "URD IQB",
+        "East 4"
+      ],
+      [
+        "Lahore, A Sentimental Journey",
+        "Pran Nevile",
+        "954.9 NEV",
+        "Gallery 3"
+      ],
+      [
+        "Introduction to Algorithms",
+        "Thomas H. Cormen et al.",
+        "005.1 COR",
+        "West 1"
+      ],
+      [
+        "The Design of Everyday Things",
+        "Don Norman",
+        "745.2 NOR",
+        "West 1"
+      ],
+      [
+        "Silent Spring",
+        "Rachel Carson",
+        "363.7 CAR",
+        "West 3"
+      ],
+      [
+        "A Brief History of Time",
+        "Stephen Hawking",
+        "523.1 HAW",
+        "West 3"
+      ],
+      [
+        "Development as Freedom",
+        "Amartya Sen",
+        "330 SEN",
+        "West 4"
+      ],
+      [
+        "The Art of Statistics",
+        "David Spiegelhalter",
+        "519.5 SPI",
+        "West 4"
+      ],
+      [
+        "Things Fall Apart",
+        "Chinua Achebe",
+        "FIC ACH",
+        "East 2"
+      ]
+    ]
+  },
+  {
+    "slug": "campus-life",
+    "title": "Campus life",
+    "summary": "A day between the quadrangle, studios and playing fields.",
+    "body": "The first cups of chai are poured before the morning lectures. By lunchtime the garden fills with student societies and the courtyard becomes a rehearsal space.\n\nThe student union hosts a societies fair during welcome week. The sports office publishes weekly practice times beside the east gate.",
+    "image": "arcade.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "student-services",
+    "title": "Student services",
+    "summary": "Advising, accessibility and wellbeing.",
+    "body": "Meet your academic adviser during the first two weeks of term to agree a study plan. The accessibility office can arrange accessible course materials and exam adjustments.\n\nStudents can request a confidential meeting at the wellbeing desk in Union Hall.",
+    "image": "courtyard.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "residences",
+    "title": "Residential life",
+    "summary": "On-campus housing for students from outside Lahore.",
+    "body": "Rooms are shared and include a desk and wardrobe for each student. Each hall has a common room and a resident tutor.\n\nHousing requests open after admission offers. The residence office assigns rooms according to travel distance and availability.",
+    "image": "courtyard.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "societies",
+    "title": "Clubs and societies",
+    "summary": "Join a debate, build an instrument or edit the student journal.",
+    "body": "The literary society meets in the library on Mondays. The robotics club holds open workshops in the science block every Wednesday afternoon.\n\nVisit Union Hall during welcome week to try an activity before joining.",
+    "image": "debate.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "news",
+    "title": "News and events",
+    "summary": "Read campus news, check public events and find official notices.",
+    "body": "Select a notice or story below to read the full update.",
+    "image": "campus.webp",
+    "category": "University",
+    "date": ""
+  },
+  {
+    "slug": "bs-computer-science",
+    "title": "BS Computer Science",
+    "summary": "Build software that people can depend on.",
+    "body": "Programming, algorithms, databases and computer networks form the core of this four-year degree. In the final year, choose a supervised project such as designing an offline timetable for commuters.\n\nEntry requires an Intermediate qualification, A levels or equivalent with mathematics. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "robotics.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-psychology",
+    "title": "BS Psychology",
+    "summary": "Study attention, memory and human behaviour.",
+    "body": "Developmental psychology, cognition, research ethics and statistics form the core of this four-year degree. In the final year, choose a supervised project such as testing how students recall unfamiliar routes.\n\nEntry requires an Intermediate qualification, A levels or equivalent. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "students.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bba",
+    "title": "BBA",
+    "summary": "Understand how organisations work and how decisions are made.",
+    "body": "Accounting, operations, organisational behaviour and marketing form the core of this four-year degree. In the final year, choose a supervised project such as planning a distribution network for a local publisher.\n\nEntry requires an Intermediate qualification, A levels or equivalent. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "arcade.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-economics",
+    "title": "BS Economics",
+    "summary": "Use evidence to study how cities change.",
+    "body": "Microeconomics, econometrics, public finance and development form the core of this four-year degree. In the final year, choose a supervised project such as mapping the cost of a commute across Lahore.\n\nEntry requires an Intermediate qualification, A levels or equivalent. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "reading-room.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-english",
+    "title": "BS English",
+    "summary": "Read across languages, places and periods.",
+    "body": "Literary criticism, South Asian writing, linguistics and translation form the core of this four-year degree. In the final year, choose a supervised project such as producing a bilingual collection of oral histories.\n\nEntry requires an Intermediate qualification, A levels or equivalent. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "debate.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-physics",
+    "title": "BS Physics",
+    "summary": "Explore the physical world through experiment.",
+    "body": "Mechanics, optics, electromagnetism and instrumentation form the core of this four-year degree. In the final year, choose a supervised project such as building a small optical instrument in the teaching lab.\n\nEntry requires an Intermediate qualification, A levels or equivalent with mathematics. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "lab.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-environmental-science",
+    "title": "BS Environmental Science",
+    "summary": "Study the connections between air, land and water.",
+    "body": "Ecology, GIS, chemistry and field methods form the core of this four-year degree. In the final year, choose a supervised project such as monitoring particulate levels along school routes.\n\nEntry requires an Intermediate qualification, A levels or equivalent. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "cholistan.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "bs-mathematics",
+    "title": "BS Mathematics",
+    "summary": "Develop mathematical arguments and computational models.",
+    "body": "Analysis, algebra, probability and numerical methods form the core of this four-year degree. In the final year, choose a supervised project such as modelling pedestrian movement through the old city.\n\nEntry requires an Intermediate qualification, A levels or equivalent with mathematics. Applicants awaiting results can apply with their most recent transcript.",
+    "image": "library.webp",
+    "category": "Programme",
+    "date": ""
+  },
+  {
+    "slug": "applications-open",
+    "title": "Autumn 2027 applications are open",
+    "summary": "Applications close on 30 June 2027.",
+    "body": "Review entry requirements on the programme page, then submit a transcript through the admissions portal. Save your reference to check the decision.",
+    "image": "campus.webp",
+    "category": "Notice",
+    "date": "2027-01-12"
+  },
+  {
+    "slug": "aid-deadline",
+    "title": "Financial aid priority deadline",
+    "summary": "Apply by 15 June for the first round of awards.",
+    "body": "The aid office will hold individual appointments in Garden Court throughout May. Bring a copy of the reference from your admission receipt.",
+    "image": "students.webp",
+    "category": "Notice",
+    "date": "2027-06-15"
+  },
+  {
+    "slug": "exam-dates",
+    "title": "Autumn examination schedule",
+    "summary": "Written examinations run from 13 to 22 December.",
+    "body": "Check your room assignment on the departmental noticeboard. Students with an exam clash should speak to the registrar before 1 December.",
+    "image": "library.webp",
+    "category": "Notice",
+    "date": "2027-12-13"
+  },
+  {
+    "slug": "clean-air",
+    "title": "Students map the air along Lahore’s school routes",
+    "summary": "A pocket-sized sensor brings fieldwork to neighbourhood streets.",
+    "body": "Physics and environmental science students designed a portable monitor. Each week they compare routes and check how traffic patterns affect the readings.",
+    "image": "lab.webp",
+    "category": "News",
+    "date": "2027-01-08"
+  },
+  {
+    "slug": "archive",
+    "title": "The city in a hundred letters",
+    "summary": "A student archive opens a window on everyday life in Lahore.",
+    "body": "Students have catalogued family correspondence in Urdu and Punjabi. The collection is available by appointment in the upper gallery.",
+    "image": "reading-room.webp",
+    "category": "News",
+    "date": "2027-01-04"
+  },
+  {
+    "slug": "welcome",
+    "title": "Peer mentors take the lead on campus tours",
+    "summary": "Incoming students can now explore campus with a student from their own faculty.",
+    "body": "Mentors lead walks from the clock tower to teaching spaces, the library and the residence office. Tours leave every Thursday at noon.",
+    "image": "courtyard.webp",
+    "category": "News",
+    "date": "2026-12-18"
+  },
+  {
+    "slug": "open-day",
+    "title": "Undergraduate open day",
+    "summary": "Main quadrangle · 10 am",
+    "body": "Take a student-led walk, meet faculty advisers and visit the financial aid desk. The first tour starts beside the clock tower.",
+    "image": "campus.webp",
+    "category": "Event",
+    "date": "2027-02-20"
+  },
+  {
+    "slug": "public-lecture",
+    "title": "Public lecture on Lahore’s air",
+    "summary": "Science auditorium · 3 pm",
+    "body": "Join the air quality project team for a public discussion of field methods and a hands-on sensor demonstration.",
+    "image": "debate.webp",
+    "category": "Event",
+    "date": "2027-03-04"
+  },
+  {
+    "slug": "book-fair",
+    "title": "Spring book fair",
+    "summary": "Library garden · 11 am",
+    "body": "Independent publishers and the literary society host a day of readings, book swaps and translation workshops.",
+    "image": "library.webp",
+    "category": "Event",
+    "date": "2027-03-19"
+  },
+  {
+    "slug": "college",
+    "title": "Intermediate college",
+    "summary": "Two years after Matric, on the same campus as the university.",
+    "body": "College students attend morning classes in the east wing. They share the library, sports grounds and societies with university students. Start with Pre-Medical, Pre-Engineering, Computer Science or Humanities.\n\nAfter Matric results, take your marks sheet and a copy of your B-form to the college desk beside the east gate, weekdays from 9 am to 2 pm. O Level applicants should bring equivalence papers. College registration takes place at the desk. The online portal handles undergraduate applications.",
+    "image": "courtyard.webp",
+    "category": "College",
+    "date": ""
+  },
+  {
+    "slug": "pre-medical",
+    "title": "FSc Pre-Medical",
+    "summary": "Biology, chemistry and physics, with a weekly practical in each subject.",
+    "body": "First-year students keep a field notebook for plant observations in the college garden. In the second year, pairs work through microscopy and practical examinations in the biology lab.\n\nBring your Matric science result with biology or an equivalent qualification to the college desk. Lab orientation takes place in the first week.",
+    "image": "lab.webp",
+    "category": "Intermediate",
+    "date": ""
+  },
+  {
+    "slug": "pre-engineering",
+    "title": "FSc Pre-Engineering",
+    "summary": "Mathematics, physics and chemistry with time in the workshop.",
+    "body": "Students put mechanics into practice by testing small bridges under load. The workshop opens for supervised project work on Thursday afternoons.\n\nMatric science with mathematics or equivalent is required. Visit the east gate college desk with your result before choosing your practical group.",
+    "image": "robotics.webp",
+    "category": "Intermediate",
+    "date": ""
+  },
+  {
+    "slug": "ics",
+    "title": "ICS Computer Science",
+    "summary": "Mathematics and computing with physics or statistics.",
+    "body": "Start with logic and short programs, then build a searchable record of the college book collection. Lab sessions run in pairs and include individual practical assessments.\n\nApplicants need Matric mathematics or equivalent. Choose physics or statistics at the college desk when you register.",
+    "image": "robotics.webp",
+    "category": "Intermediate",
+    "date": ""
+  },
+  {
+    "slug": "humanities",
+    "title": "FA Humanities",
+    "summary": "Choose three subjects from economics, civics, psychology and literature.",
+    "body": "The first-year seminar follows a neighbourhood story through interviews and newspaper archives. In the second year, present a short essay at the college symposium.\n\nStudents from arts and science backgrounds can register. Bring your Matric result or equivalent and discuss your subject combination with a college adviser.",
+    "image": "courtyard.webp",
+    "category": "Intermediate",
+    "date": ""
+  },
+  {
+    "slug": "sports",
+    "title": "Sports & recreation",
+    "summary": "Find a practice session, borrow equipment or try out for a team.",
+    "body": "The east ground hosts football on Tuesdays and Thursdays at 4 pm. Cricket nets open on Saturdays from 8 to 10 am. Sign in with your college or university card at the pavilion.\n\nThe indoor hall is behind the pavilion. Women’s badminton runs on Mondays and Wednesdays at 3 pm. Rackets are available at the desk. The first practice of each month is open to beginners.",
+    "image": "football.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "badminton",
+    "title": "Women’s badminton",
+    "summary": "Monday and Wednesday at 3 pm in the indoor hall.",
+    "body": "Court one is for footwork and serving practice. Court two hosts rotating doubles, with pairs changing after each game. Beginners can start on the first practice day of the month.\n\nEnter from the east pavilion and sign out a racket at the desk. Wear indoor shoes. Return borrowed equipment before the hall closes at 5 pm.",
+    "image": "badminton.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "debating",
+    "title": "Debating society",
+    "summary": "Thursday at 2 pm in Union Hall. Sessions alternate between Urdu and English.",
+    "body": "Each week two speakers take a motion from the floor. A student timekeeper gives each side four minutes, followed by questions from the audience.\n\nFor a first visit, come ten minutes early and ask the chair for a one-minute opening slot. You can also join the research team or learn to adjudicate.",
+    "image": "debate.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "robotics",
+    "title": "Robotics workshop",
+    "summary": "Wednesdays at 3 pm in the science block, room S12.",
+    "body": "The first build is a small car that follows a strip of tape. College and university students work together on the chassis, wiring and control code.\n\nA workshop mentor issues a kit to each pair at the door. Bring your student card. Sessions finish at 5 pm with a test run on the courtyard track.",
+    "image": "robotics.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "fieldwork",
+    "title": "Fieldwork in Cholistan",
+    "summary": "Environmental science students trace how water moves through the desert.",
+    "body": "On a three-day winter field course, students follow low dunes between rainwater ponds. At each stop they sketch the slope, log soil moisture and note the plants that grow beside the water.\n\nBack in Lahore, groups compare their maps with rainfall records in the library. Second-year students can register for the next field methods module at the science office in November.",
+    "image": "cholistan.webp",
+    "category": "Research",
+    "date": ""
+  },
+  {
+    "slug": "dining",
+    "title": "Food on campus",
+    "summary": "Breakfast by the garden gate, lunch in Union Hall and tea under the trees.",
+    "body": "Garden Café opens at 7:30 am on teaching days. Parathas and omelettes are served until 10 am. From 3 pm the courtyard counter sells tea, samosas and fresh jalebi. The café closes at 6 pm.\n\nUnion Hall serves lunch from noon to 2:30 pm. The daily menu includes a vegetable curry, rice and dal. On Fridays, the kitchen serves kheer with lunch.",
+    "image": "cafe.webp",
+    "category": "Campus",
+    "date": ""
+  },
+  {
+    "slug": "collections",
+    "title": "Special collections",
+    "summary": "Newspapers, manuscripts and student journals in the upper gallery.",
+    "body": "The archive desk is open from 10 am to 4 pm on weekdays. Bring your campus card and the shelf reference of the volume you wish to consult. Staff will bring it to a reading desk.\n\nThe college magazine collection begins in 1938. Bound volumes of Lahore newspapers are arranged by month and year. Archive material stays in the gallery.",
+    "image": "library.webp",
+    "category": "Academics",
+    "date": ""
+  },
+  {
+    "slug": "borrowing",
+    "title": "Borrowing & renewals",
+    "summary": "Use your campus card at the main reading room desk.",
+    "body": "College students can borrow three books at a time and university students can borrow six. Standard loans last 14 days. Ask the desk to renew once before your due date if no one else is waiting.\n\nReturn books at the desk during opening hours or use the return slot beside the library entrance. Reference books, newspapers and manuscripts stay in the library.",
+    "image": "reading-room.webp",
+    "category": "Academics",
+    "date": ""
+  },
+  {
+    "slug": "transport",
+    "title": "Getting to campus",
+    "summary": "The college gate and the university entrance are a short walk apart.",
+    "body": "For the main campus, use the garden gate and follow the path towards the clock tower. The east gate is nearest to the college office and playing fields. Bicycle racks are beside both gates.\n\nA campus shuttle runs between the east gate, residences and library every 20 minutes on teaching days from 8 am to 5 pm. Ask the gate desk for an accessible pickup.",
+    "image": "campus.webp",
+    "category": "Campus",
+    "date": ""
+  }
+]

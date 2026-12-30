@@ -1,0 +1,48 @@
+name: fmcu
+services:
+  campus:
+    build:
+      context: .
+      dockerfile: hosting/Dockerfile
+    restart: unless-stopped
+    mem_limit: 512m
+    env_file: .env
+    volumes:
+      - classic:/srv/campus/legacy/data
+      - storage:/srv/campus/modern/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [coolify, database]
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: coolify
+      traefik.http.routers.fmcu-origin.entrypoints: https
+      traefik.http.routers.fmcu-origin.rule: Host(`${FMCU_HOST:?}`)
+      traefik.http.routers.fmcu-origin.tls: "true"
+      traefik.http.routers.fmcu-origin.tls.certresolver: letsencrypt
+      traefik.http.services.fmcu-origin.loadbalancer.server.port: "80"
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      POSTGRES_USER: fmcu
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?}
+    volumes:
+      - pg:/var/lib/postgresql/data
+    networks: [database]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U fmcu"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+networks:
+  coolify:
+    external: true
+  database:
+    internal: true
+volumes:
+  pg:
+  classic:
+  storage:
