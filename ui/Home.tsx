@@ -147,7 +147,7 @@ function History({ lookup, ur }: View) {
   const [era, change] = useState(0);
   const track = useRef<HTMLDivElement>(null);
   const panel = useRef<HTMLElement>(null);
-  // Keep the three dates clickable even when the browser can't pin the story.
+  // The timeline follows the panel's actual sticky travel, including after rotation.
   useEffect(() => {
     const rail = track.current!;
     const stage = panel.current!;
@@ -166,10 +166,10 @@ function History({ lookup, ur }: View) {
         frame = requestAnimationFrame(update);
     }
     function measure() {
-      rail.toggleAttribute(
-        "data-scroll",
-        motion.matches && stage.offsetHeight <= innerHeight,
-      );
+      // With enlarged text, let any excess height scroll past before pinning
+      // the year controls. The same inset is used for the date shortcuts.
+      rail.style.setProperty("--pin", Math.min(0, innerHeight - stage.offsetHeight) + "px");
+      rail.toggleAttribute("data-scroll", motion.matches);
       scroll();
     }
     const observer = new ResizeObserver(measure);

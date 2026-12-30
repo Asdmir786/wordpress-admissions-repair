@@ -163,7 +163,7 @@
 }
 .history-track[data-scroll] .u-history {
   position: sticky;
-  top: 0;
+  top: var(--pin, 0px);
 }
 /* Put the extra length into content so sticky can travel inside its parent. */
 .history-track[data-scroll]::after {
@@ -300,6 +300,46 @@
   }
   .u-years {
     max-width: calc(100% - 54px);
+  }
+}
+/* Keep the dates and each era together on small phones and in landscape. */
+@media (max-height: 650px) {
+  .history-track .u-history .u-wrap {
+    padding-block: 4svh;
+  }
+  #campus-main .u-history .u-mark {
+    margin-bottom: 2svh;
+  }
+  .u-era {
+    min-height: 0;
+  }
+  .u-era strong {
+    font-size: clamp(40px, 12svh, 78px);
+  }
+  #campus-main .u-era h2 {
+    font-size: clamp(24px, 5.5svh, 36px);
+    max-width: 28ch;
+  }
+  #campus-main .u-history .u-era p:not(.u-mark) {
+    font-size: clamp(14px, 3.4svh, 17px);
+    line-height: 1.4;
+    margin-top: 1.6svh;
+  }
+  #campus-main .u-history .u-inline,
+  .u-years {
+    margin-top: 3svh;
+  }
+  #campus-main .u-years button {
+    font-size: clamp(20px, 4svh, 26px);
+    padding-block: 14px 6px;
+  }
+}
+@media (max-width: 760px) and (max-height: 650px) {
+  .history-track #history:after {
+    background: linear-gradient(0deg, #031f19 0%, #031f19dd 54%, #031f1990);
+  }
+  .history-track #history img {
+    height: 100%;
   }
 }
 @media (prefers-reduced-motion: reduce) {
