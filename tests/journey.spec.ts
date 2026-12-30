@@ -5,10 +5,17 @@ test("upload loss on WordPress and recovery on Laravel with matching receipt", a
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/apply");
   await page.getByRole("link", { name: "Before" }).click();
-  await expect(page).toHaveURL(/4631\/apply\/?$/);
+  await expect(page).toHaveURL(
+    (url) =>
+      url.port === "4631" &&
+      url.pathname.replace(/\/$/, "") === "/apply" &&
+      url.searchParams.get("programme") === "BS Computer Science",
+  );
   await page.getByText("Test an interruption").click();
   await expect(page.locator("#result")).toHaveClass("error");
-  await expect(page.locator("#result")).toContainText("Upload interrupted at 50%");
+  await expect(page.locator("#result")).toContainText(
+    "Upload interrupted at 50%",
+  );
   await expect(page.locator("progress")).toHaveJSProperty("value", 0);
   await page.getByRole("link", { name: "After", exact: true }).click();
   await expect(page).toHaveURL(/4630\/apply/);

@@ -2,6 +2,7 @@
 const switcher=document.querySelector('.comparison a');
 switcher.addEventListener('click',event=>{
   if (event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey ||
+      (switcher.origin === location.origin && 'onpagereveal' in window && 'CSSViewTransitionRule' in window) ||
       matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.animate) return;
   event.preventDefault();
   if (document.querySelector('.page-turn')) return;
@@ -47,6 +48,17 @@ document.querySelector('#search')?.addEventListener('input',event=>{
   document.querySelector('#empty').hidden=Boolean(document.querySelector('tbody tr:not([hidden])'));
 });
 const form=document.querySelector('#application');
+if (form) {
+  const choice = form.elements.namedItem('programme');
+  const syncChoice = () => {
+    const destination = new URL(switcher.href);
+    destination.searchParams.set('programme', choice.value);
+    switcher.href = destination.href;
+    document.querySelector('[data-updated]').href = destination.href;
+  };
+  choice.addEventListener('change', syncChoice);
+  window.addEventListener('pageshow', event => { if (event.persisted) syncChoice(); });
+}
 form?.addEventListener('submit',async event=>{
   event.preventDefault();
   const result=document.querySelector('#result');
@@ -83,7 +95,6 @@ form?.addEventListener('submit',async event=>{
     }
   } catch(error){
     group.disabled=false;
-    form.reset();
     progress.value=0;
     result.className='error';
     result.textContent=error.message || 'Please check your connection and start again.';

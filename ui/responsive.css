@@ -150,7 +150,7 @@
   .u-bar nav a:nth-child(3) {
     display: none;
   }
-  .u-compare a {
+  .u-compare > :is(a, span) {
     padding-inline: 8px;
   }
   .u-history:after {
@@ -352,7 +352,7 @@
   .u-actions {
     gap: 8px;
   }
-  .u-compare a {
+  .u-compare > :is(a, span) {
     padding-inline: 6px;
   }
 }

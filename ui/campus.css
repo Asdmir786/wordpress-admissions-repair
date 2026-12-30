@@ -35,10 +35,10 @@
   border-color: #fff5;
   padding: 2px;
 }
-.unav .u-compare a {
+.unav .u-compare > :is(a, span) {
   border-radius: 30px;
 }
-.unav .u-compare a[aria-current] {
+.unav .u-compare [aria-current] {
   background: var(--paper);
 }
 .unav :is(.u-btn, .u-btn.pine),

@@ -166,7 +166,19 @@ const chapters: Chapter[] = [
 ];
 
 export default function DayBanner({ ur }: Pick<View, "ur">) {
-  const [slide, set] = useState(0);
+  const [slide, setSlide] = useState(0);
+  const [failed, setFailed] = useState<Set<number>>(() => new Set());
+  function select(index: number) {
+    // A preloaded scene may already have failed before its first visit.
+    if (failed.has(index)) {
+      setFailed((previous) => {
+        const next = new Set(previous);
+        next.delete(index);
+        return next;
+      });
+    }
+    setSlide(index);
+  }
   const active = chapters[slide];
   const locale = ur ? "ur" : "en";
   const copy = active[locale];
@@ -189,7 +201,7 @@ export default function DayBanner({ ur }: Pick<View, "ur">) {
     };
   }, []);
   const move = (direction: number) =>
-    set((i) => (i + direction + chapters.length) % chapters.length);
+    select((slide + direction + chapters.length) % chapters.length);
   return (
     <section
       className="u-hero"
@@ -220,7 +232,14 @@ export default function DayBanner({ ur }: Pick<View, "ur">) {
           className={"u-scene " + (i === slide ? "active" : "")}
           fetchPriority={i === slide ? "high" : "low"}
           decoding="async"
-          src={"/media/day-" + key + ".webp"}
+          src={
+            failed.has(i) ? "/media/campus.webp" : "/media/day-" + key + ".webp"
+          }
+          onError={
+            failed.has(i)
+              ? undefined
+              : () => setFailed((previous) => new Set(previous).add(i))
+          }
         />
       ))}
       <div className="u-wrap u-stage">
@@ -263,7 +282,7 @@ export default function DayBanner({ ur }: Pick<View, "ur">) {
                   : e.key === "End"
                     ? chapters.length - 1
                     : (slide + delta + chapters.length) % chapters.length;
-              set(i);
+              select(i);
               e.currentTarget
                 .querySelectorAll("button")
                 [i].focus({ preventScroll: true });
@@ -275,7 +294,7 @@ export default function DayBanner({ ur }: Pick<View, "ur">) {
                 type="button"
                 aria-label={scene[locale].label}
                 aria-pressed={slide === i}
-                onClick={() => set(i)}
+                onClick={() => select(i)}
               >
                 <img
                   src={"/media/thumb-" + scene.key + ".webp"}

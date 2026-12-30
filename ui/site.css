@@ -130,7 +130,7 @@ select:focus-visible {
   font-size: 12px;
   font-weight: 600;
 }
-.u-compare a {
+.u-compare > :is(a, span) {
   padding: 2px 12px;
   border-radius: 2px;
   line-height: 18px;
@@ -138,7 +138,7 @@ select:focus-visible {
 .u-compare a:hover {
   background: #ffffff24;
 }
-.u-compare a[aria-current] {
+.u-compare [aria-current] {
   color: var(--forest);
   background: #f4e9ca;
 }

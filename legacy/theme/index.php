@@ -3,6 +3,12 @@ $pages=fmcu_pages();
 $slug=is_front_page()?'home':(get_queried_object()->post_name ?? '');
 $page=$pages[$slug] ?? ['title'=>'Page not found','summary'=>'Visit the university homepage to continue.','body'=>'','image'=>'','category'=>''];
 $after=FMCU_AFTER.'/'.($slug==='home'?'':$slug);
+if ($slug==='apply') {
+    $value = $_GET['programme'] ?? '';
+    $key = is_string($value) ? sanitize_title(wp_unslash($value)) : '';
+    $requested = ($pages[$key]['category'] ?? '') === 'Programme' ? $pages[$key]['title'] : '';
+    if ($requested !== '') $after .= '?programme='.rawurlencode($requested);
+}
 $nav=['home'=>'Home','about'=>'About FMCU','college'=>'College','faculties'=>'University','admissions'=>'Admissions','research'=>'Research','campus-life'=>'Campus life','news'=>'News','contact'=>'Contact'];
 $section=fn($cat)=>array_filter($pages,fn($p)=>$p['category']===$cat);
 $news=$section('News')+$section('Event');
@@ -36,13 +42,18 @@ function fmcu_listing(array $items) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<style>
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important }
+  }
+</style>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title><?= esc_html($page['title']) ?> | FMCU Lahore</title>
 <link rel="icon" type="image/svg+xml" href="/media/crest.svg">
 <link rel="stylesheet" href="/style.css">
-<script defer src="/site.js?v=2"></script>
-<style>@view-transition { navigation: auto; }</style>
+<script defer src="/site.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>

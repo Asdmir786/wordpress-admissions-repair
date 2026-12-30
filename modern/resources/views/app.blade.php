@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{{-- Cross-document opt-in must be available before the destination's first paint. --}}
+<style>
+    @view-transition { navigation: auto; }
+    @media (prefers-reduced-motion: reduce) {
+        ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important }
+    }
+</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <meta name="robots" content="noindex, nofollow">
@@ -9,6 +16,9 @@
 <link rel="icon" href="/media/crest.svg">
 @if(request()->is('/'))<link rel="preload" href="/media/day-arrival.webp" as="image" fetchpriority="high">@endif
 <title>Forman Muslim College University · Lahore</title>
+@if(request()->header('Sec-Fetch-Site') === 'same-origin')
+    @php(app(\Illuminate\Foundation\Vite::class)->useScriptTagAttributes(['blocking' => 'render']))
+@endif
 @vite('ui/main.tsx')
 @inertiaHead
 </head>

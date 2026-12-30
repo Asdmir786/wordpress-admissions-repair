@@ -2,9 +2,6 @@
 .u-lead h1 span {
   display: block;
 }
-@view-transition {
-  navigation: auto;
-}
 @media (prefers-reduced-motion: no-preference) {
   .u-section.in-view > * {
     animation: arrive 0.78s var(--ease) backwards;

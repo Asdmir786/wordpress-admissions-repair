@@ -11,6 +11,7 @@ import {
   ArrowLeftRight,
 } from "lucide-react";
 import { Application, Staff } from "../portal";
+import { programmes } from "../portal/admissions";
 import {
   groups,
   link,
@@ -37,14 +38,37 @@ function Identity({ ur }: { ur: boolean }) {
   );
 }
 
-function Header({ view, toggle }: { view: View; toggle: () => void }) {
+function Header({
+  view,
+  toggle,
+  programme,
+}: {
+  view: View;
+  toggle: () => void;
+  programme: string;
+}) {
   const { slug, ur, pages, lookup } = view;
+  const before =
+    original(slug) +
+    (slug === "apply" && programme
+      ? "?programme=" + encodeURIComponent(programme)
+      : "");
+  const [compact, setCompact] = useState(
+    () => matchMedia("(max-width: 1050px)").matches,
+  );
   const [panel, open] = useState(""),
     [mobile, setMobile] = useState(false),
     [query, search] = useState("");
   const ref = useRef<HTMLElement>(null),
+    trigger = useRef<HTMLButtonElement>(null),
     dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
+    const query = matchMedia("(max-width: 1050px)");
+    function resize() {
+      setCompact(query.matches);
+      setMobile(false);
+      open("");
+    }
     function close(e: Event) {
       if (!ref.current?.contains(e.target as Node)) {
         open("");
@@ -53,14 +77,20 @@ function Header({ view, toggle }: { view: View; toggle: () => void }) {
     }
     function key(e: KeyboardEvent) {
       if (e.key === "Escape") {
+        if (trigger.current?.getAttribute("aria-expanded") === "true")
+          trigger.current.focus();
         open("");
         setMobile(false);
       }
     }
     document.addEventListener("pointerdown", close);
+    document.addEventListener("focusin", close);
+    query.addEventListener("change", resize);
     document.addEventListener("keydown", key);
     return () => {
       document.removeEventListener("pointerdown", close);
+      document.removeEventListener("focusin", close);
+      query.removeEventListener("change", resize);
       document.removeEventListener("keydown", key);
     };
   }, []);
@@ -80,6 +110,35 @@ function Header({ view, toggle }: { view: View; toggle: () => void }) {
           "apply",
         ].includes(p.slug),
       );
+  const navigation = (
+    <nav
+      id="primary-navigation"
+      aria-label="Primary"
+      className={mobile ? "u-links expanded" : "u-links"}
+    >
+      {groups.map(([en, u, ...links]) => (
+        <div key={en}>
+          <button
+            aria-expanded={panel === en}
+            onClick={() => open(panel === en ? "" : en)}
+          >
+            {ur ? u : en}
+            <ChevronDown size={14} />
+          </button>
+          {panel === en && (
+            <div className="u-drop">
+              {links.map((s) => (
+                <a key={s} href={link(s)}>
+                  {lookup[s]?.title || s}
+                  <ArrowUpRight size={16} />
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      ))}
+    </nav>
+  );
   return (
     <header ref={ref} className="unav" data-page={slug}>
       <div className="u-bar">
@@ -104,44 +163,17 @@ function Header({ view, toggle }: { view: View; toggle: () => void }) {
               </button>
             )}
             <div className="u-compare" dir="ltr">
-              <a href={original(slug)} data-other>
+              <a href={before} data-other>
                 Before
               </a>
-              <a href={link(slug)} aria-current="true">
-                After
-              </a>
+              <span aria-current="true">After</span>
             </div>
           </div>
         </div>
       </div>
       <div className="u-wrap u-mast">
         <Identity ur={ur} />
-        <nav
-          aria-label="Primary"
-          className={mobile ? "u-links expanded" : "u-links"}
-        >
-          {groups.map(([en, u, ...links]) => (
-            <div key={en}>
-              <button
-                aria-expanded={panel === en}
-                onClick={() => open(panel === en ? "" : en)}
-              >
-                {ur ? u : en}
-                <ChevronDown size={14} />
-              </button>
-              {panel === en && (
-                <div className="u-drop">
-                  {links.map((s) => (
-                    <a key={s} href={link(s)}>
-                      {lookup[s]?.title || s}
-                      <ArrowUpRight size={16} />
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
-          ))}
-        </nav>
+        {!compact && navigation}
         <div className="u-actions">
           <button
             aria-label="Search"
@@ -158,14 +190,20 @@ function Header({ view, toggle }: { view: View; toggle: () => void }) {
             <ArrowUpRight size={17} />
           </a>
           <button
+            ref={trigger}
+            aria-controls="primary-navigation"
             className="u-hamb"
             aria-expanded={mobile}
             aria-label="Menu"
-            onClick={() => setMobile(!mobile)}
+            onClick={() => {
+              open("");
+              setMobile(!mobile);
+            }}
           >
             {mobile ? <X /> : <Menu />}
           </button>
         </div>
+        {compact && navigation}
       </div>
       <dialog
         ref={dialog}
@@ -456,6 +494,10 @@ function Migration({ report }: Props) {
 }
 export default function University(props: Props) {
   const { slug, pages: originals } = props;
+  const [programme, setProgramme] = useState(() => {
+    const choice = new URLSearchParams(location.search).get("programme");
+    return choice && programmes.includes(choice) ? choice : "";
+  });
   const [ur, setUr] = useState(
     () =>
       localStorage.getItem("fmcu-language") === "ur" &&
@@ -488,11 +530,16 @@ export default function University(props: Props) {
         e.metaKey ||
         e.ctrlKey ||
         e.shiftKey ||
+        e.altKey ||
         e.button !== 0 ||
+        (a.origin === location.origin &&
+          "onpagereveal" in window &&
+          "CSSViewTransitionRule" in window) ||
         matchMedia("(prefers-reduced-motion: reduce)").matches
       )
         return;
       e.preventDefault();
+      if (document.body.classList.contains("u-depart")) return;
       document.body.classList.add("u-depart");
       setTimeout(() => {
         location.assign(a.href);
@@ -527,6 +574,7 @@ export default function University(props: Props) {
       </a>
       <Header
         view={view}
+        programme={programme}
         toggle={() => {
           localStorage.setItem("fmcu-language", ur ? "en" : "ur");
           setUr(!ur);
@@ -534,7 +582,7 @@ export default function University(props: Props) {
       />
       {slug === "apply" ? (
         <div id="app-root">
-          <Application />
+          <Application onProgramme={setProgramme} />
         </div>
       ) : slug === "migration" ? (
         <Migration {...props} />

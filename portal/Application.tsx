@@ -41,7 +41,11 @@ function prefill(d: Draft) {
   };
 }
 
-export function Application() {
+export function Application({
+  onProgramme,
+}: {
+  onProgramme: (value: string) => void;
+}) {
   const [draft, setDraft] = useState<Draft>();
   const [fields, setFields] = useState({ name: "", programme: "" });
   const [step, setStep] = useState(0);
@@ -54,6 +58,9 @@ export function Application() {
   const complete = draft && draft.chunks === draft.total;
   const saved =
     draft && draft.name === fields.name && draft.programme === fields.programme;
+  useEffect(() => {
+    if (fields.programme) onProgramme(fields.programme);
+  }, [fields.programme, onProgramme]);
 
   function go(next: number) {
     setStep(next);

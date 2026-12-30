@@ -1,5 +1,5 @@
 <?php
-$requested=$pages[sanitize_title(wp_unslash($_GET['programme']??''))]['title']??'BS Computer Science';
+if ($requested === '') $requested='BS Computer Science';
 $programmes=fmcu_programmes();
 ?>
 <p>Choose a programme and attach the prepared transcript. Keep the page open until you receive an application number.</p>
@@ -19,5 +19,5 @@ $programmes=fmcu_programmes();
   </fieldset>
 </form>
 <p role="status" id="result" tabindex="-1" hidden></p>
-<p><a href="/staff">Check admissions register</a> &nbsp; · &nbsp; <a href="<?=esc_url(FMCU_AFTER.'/apply')?>">Try the updated form</a></p>
+<p><a href="/staff">Check admissions register</a> &nbsp; · &nbsp; <a data-updated href="<?=esc_url($after)?>">Try the updated form</a></p>
 

@@ -27,6 +27,9 @@ export default async function handler(req, res) {
       .filter((c) => /^(fmcu_session|fmcu_legacy)=/.test(c))
       .join("; "),
   };
+  // Let the renderer distinguish an internal navigation from a cold visit.
+  if (req.headers["sec-fetch-site"] === "same-origin")
+    headers["sec-fetch-site"] = "same-origin";
   let body;
   if (post) {
     const classic = path === "before/apply";
