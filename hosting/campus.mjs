@@ -3,7 +3,7 @@ const routes =
   /^(?:[a-z0-9-]+|before\/[a-z0-9-]+|api\/(?:draft(?:\/(?:transcript|chunk|submit|reset))?|applications(?:\/[A-Z0-9-]+(?:\/document)?)?))$/;
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "private, no-store");
-  const { path, programme } = req.query;
+  const { path, programme, reference } = req.query;
   if (typeof path !== "string" || !routes.test(path) || path.length > 90)
     return res.status(404).end();
   const post = req.method === "POST";
@@ -12,6 +12,12 @@ export default async function handler(req, res) {
   const url = new URL(process.env.FMCU_ORIGIN);
   if (typeof programme === "string" && programme.length <= 100)
     url.searchParams.set("programme", programme);
+  if (
+    path === "staff" &&
+    typeof reference === "string" &&
+    /^FMCU-[A-Z0-9-]{1,48}$/.test(reference)
+  )
+    url.searchParams.set("reference", reference);
   const headers = {
     "x-campus-key": process.env.FMCU_ORIGIN_KEY,
     "x-campus-route": path === "home" ? "/" : "/" + path,

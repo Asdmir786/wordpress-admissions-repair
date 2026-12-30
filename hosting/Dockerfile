@@ -10,7 +10,8 @@ COPY sqlite-database-integration/db.copy legacy/wp/wp-content/db.php
 COPY legacy/wp-config.php legacy/wp/
 COPY legacy/admissions.php legacy/wp/wp-content/mu-plugins/admissions.php
 COPY legacy/theme legacy/wp/wp-content/themes/fmcu
-COPY legacy/Transcript.pdf legacy/records.php legacy/seed.php legacy/
+COPY legacy/Transcript.pdf /srv/campus/Transcript.pdf
+COPY legacy/records.php legacy/seed.php legacy/
 COPY shared/content.json shared/export.json shared/
 COPY modern modern
 RUN chown -R www-data:www-data modern/storage modern/bootstrap/cache

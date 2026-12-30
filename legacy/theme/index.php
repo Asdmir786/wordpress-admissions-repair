@@ -41,7 +41,8 @@ function fmcu_listing(array $items) {
 <title><?= esc_html($page['title']) ?> | FMCU Lahore</title>
 <link rel="icon" type="image/svg+xml" href="/media/crest.svg">
 <link rel="stylesheet" href="/style.css">
-<script defer src="/site.js"></script>
+<script defer src="/site.js?v=2"></script>
+<style>@view-transition { navigation: auto; }</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>

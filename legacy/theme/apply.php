@@ -5,7 +5,7 @@ $programmes=fmcu_programmes();
 <p>Choose a programme and attach the prepared transcript. Keep the page open until you receive an application number.</p>
 <form action="/apply" method="post" id="application">
   <?php wp_nonce_field('admission-'.fmcu_session(),'nonce',false); ?>
-  <fieldset>
+  <fieldset disabled>
     <legend>Undergraduate application</legend>
     <label>Applicant
       <select name="applicant"><?php foreach(FMCU_NAMES as $name):?><option><?=esc_html($name)?></option><?php endforeach?></select>

@@ -90,3 +90,5 @@ form?.addEventListener('submit',async event=>{
   }
   result.focus();
 });
+// Wait for the chunk handler before allowing a native form submission.
+if (form) form.querySelector('fieldset').disabled=false;
